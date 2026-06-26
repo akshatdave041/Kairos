@@ -1,0 +1,6 @@
+{
+  "name": "Kairos",
+  "description": "AI-powered productivity assistant with smart scheduling, Pomodoro focus, voice input, and insights.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
